@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Resources:
+  AlphaBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: lim-44573-alpha
+  BetaBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: lim-44573-beta
